@@ -1,0 +1,6 @@
+### I downloaded version 0.1.2 and it keeps updating. Is this normal?
+No. It should only update once. There are multiple possible issues:
+1. **You put the application somewhere, where UAC protection is active (e.g. `C:\Program Files`).** It is then impossible to write, delete or rename files. But this is very important for the update process. So you have to either execute the application with higher permissions or move the application where no UAC protection is active; our own documents, desktop, etc.
+2. **You didn't wait long enough before restarting the application.* After the application exits automatically it waits two seconds and then deletes the `app.asar` in the `resources` folder and renames the `update.asar` into `app.asar`. You can do that manually or just wait a bit longer after the application exits.
+
+If nothing works, go to the [releases](https://github.com/PakL/TTVStreamerTool/releases) page, download the `app.asar` of the latest release and replace it in your `resources` folder.
