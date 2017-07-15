@@ -32,4 +32,4 @@ This is a language json file for the [i18n-nodejs](https://www.npmjs.com/package
 
 ***
 
-From here on you can do basically anything. You can modify the main document and destroy everything or build upon it. Now to the important parts. You get a TTVTool object when the addon is created. With this object you have access to pretty much every function of the tool. [[Read more information about it here|TTVTool]].
+From here on you can do basically anything. You can modify the main document and destroy everything or build upon it. Now to the important parts. You get a TTVTool object when the addon is created. With this object you have access to pretty much every function of the tool. [Read more information about it here](https://github.com/PakL/TTVStreamerTool/blob/master/docs/TTVTool.md).
